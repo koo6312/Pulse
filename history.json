@@ -43729,5 +43729,12 @@
   "chartSize": 100,
   "versions": [],
   "totalSales": 0
+ },
+ {
+  "fetchedAt": "2026-12-03T15:02:19.323Z",
+  "aggregatedAt": "2026.12.04 00:00",
+  "chartSize": 100,
+  "versions": [],
+  "totalSales": 0
  }
 ]
