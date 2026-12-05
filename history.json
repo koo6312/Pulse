@@ -44260,5 +44260,12 @@
    }
   ],
   "totalSales": 92
+ },
+ {
+  "fetchedAt": "2026-12-05T01:00:24.525Z",
+  "aggregatedAt": "2026.12.05 10:00",
+  "chartSize": 100,
+  "versions": [],
+  "totalSales": 0
  }
 ]
