@@ -46665,5 +46665,20 @@
    }
   ],
   "totalSales": 28
+ },
+ {
+  "fetchedAt": "2026-12-08T08:14:00.293Z",
+  "aggregatedAt": "2026.12.08 17:12",
+  "chartSize": 100,
+  "versions": [
+   {
+    "rank": 58,
+    "version": "Guardian",
+    "name": "PULSE: 미니앨범 4집, Guardian ver.",
+    "sales": 12,
+    "index": 36
+   }
+  ],
+  "totalSales": 12
  }
 ]
