@@ -49344,5 +49344,34 @@
    }
   ],
   "totalSales": 61
+ },
+ {
+  "fetchedAt": "2026-12-11T13:27:10.097Z",
+  "aggregatedAt": "2026.12.11 22:25",
+  "chartSize": 100,
+  "versions": [
+   {
+    "rank": 67,
+    "version": "Guardian",
+    "name": "PULSE: 미니앨범 4집, Guardian ver.",
+    "sales": 14,
+    "index": 42
+   },
+   {
+    "rank": 73,
+    "version": "Standard",
+    "name": "PULSE: 미니앨범 4집, Standard ver.",
+    "sales": 28,
+    "index": 37.8
+   },
+   {
+    "rank": 82,
+    "version": "Limited",
+    "name": "PULSE: 미니앨범 4집, Limited ver.",
+    "sales": 21,
+    "index": 35
+   }
+  ],
+  "totalSales": 63
  }
 ]
