@@ -55832,5 +55832,12 @@
    }
   ],
   "totalSales": 0
+ },
+ {
+  "fetchedAt": "2026-12-20T06:28:44.270Z",
+  "aggregatedAt": "2026.12.20 15:27",
+  "chartSize": 100,
+  "versions": [],
+  "totalSales": 0
  }
 ]
